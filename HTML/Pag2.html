@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+  <title>QuestMax</title>
+  <!-- Required meta tags -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <link rel="stylesheet" href="../CSS/Pag2.css">
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
+    integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+
+  <!-- Sweet Alert -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/sweetalert2/11.10.1/sweetalert2.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/sweetalert2/11.10.1/sweetalert2.min.js"></script>
+
+</head>
+
+<body id="body">
+
+  <style>
+    .nav-link:hover{
+      font-size:18px
+    }
+  </style>
+
+
+  <nav class="navbar navbar-expand-lg navbar-light" style="z-index: 3; background-color: black;">
+    <h3><a class="Quest" style="color: white;" href="../HTML/Pag0.html">QuestMax</h3>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#conteudoNavbarSuportado"
+      aria-controls="conteudoNavbarSuportado" aria-expanded="false" aria-label="Alterna navegação">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="conteudoNavbarSuportado">
+      <ul class="navbar-nav mr-auto">
+        <li class="nav-item active">
+          <a class="nav-link" href="../HTML/Pag2.html"
+            style="color: white;margin-left: 20px;">Questionario<span class="sr-only"></span></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" style="color: white;"
+           href="E:\1EETIM\leandro22_lukacs25_semanadaetec\HTML\index.html">Login</a>
+        </li>
+        
+      </ul>
+    </div>
+  </nav>
+
+  <div id="cima" class="jumbotron jumbotron-fluid text-white "
+    style="background-color: black; position: relative; border-top: 1px solid white;">
+    <div class="container">
+      <h1 class="display-4" style="z-index: 2;">Questionario</h1>
+      <p class="lead" style="z-index: 2;">Responda às questões abaixo.</p>
+    </div>
+  </div>
+
+  <form id="Quest" name="frmcheck" method="post">
+    <div id="pt1">
+        <h5>Para qual time você torce?</h5>
+        <input name="Times" type="radio"><label>Palmeiras</label><br>
+        <input name="Times" type="radio"><label>Santos</label><br>
+        <input name="Times" type="radio"><label>Corinthians</label><br>
+        <input name="Times" type="radio"><label>São Paulo</label><br>
+        <input name="Times" type="radio"><input name="Times" type="text" placeholder="Outro" style="margin-left: 12px;">  
+    </div>
+
+    <div id="pt2">
+      <div id="spc">
+        <h5>Por que você torce para esse time?</h5>
+        <input type="checkbox"><Label>Por influencia da minha familia</Label><br>
+        <input type="checkbox"><Label>Por influencia dos meus amigos</Label><br>
+        <input type="checkbox"><Label>Pois gosto do clube no geral</Label><br>
+        <input type="checkbox"><Label>Pela fase do clube</Label><br>
+        <input type="checkbox"><input type="Text" placeholder="Outro" style="margin-left: 12px;">
+      </div>
+    </div>
+
+    <div id="pt3">
+      <div id="spc">
+        <H5>Você vai para o estadio para ver o seu time jogar?</H5>
+        <input name="Estadio" type="radio"><label>Nunca fui</label><br>
+        <input name="Estadio" type="radio"><label>Raramente</label><br>
+        <input name="Estadio" type="radio"><label>As vezes</label><br>
+        <input name="Estadio" type="radio"><label>Sempre</label><br>
+      </div>
+    </div>
+
+    <div id="pt4">
+      <div id="spc">
+        <h5>Com que frequencia você assiste jogos de futebol?</h5>
+        <input name="fq" type="radio"><label>Sempre que eu consiga</label><br>
+        <input name="fq" type="radio"><label>Só quando o meu time joga</label><br>
+        <input name="fq" type="radio"><label>As vezes</label><br>
+        <input name="fq" type="radio"><label>Raramente</label><br>
+        <input name="fq" type="radio"><label>Nunca</label>
+      </div>
+    </div>
+
+    <div id="pt5">
+      <div id="spc">
+        <h5>Você acompanha noticias sobre o futebol?</h5>
+        <input name="nt" type="radio"><label>Sim, diariamente</label><br>
+        <input name="nt" type="radio"><label>Sim, só quando é algo importante</label><br>
+        <input name="nt" type="radio"><label>As vezes</label><br>
+        <input name="nt" type="radio"><label>Raramente</label><br>
+        <input name="nt" type="radio"><label>Nunca</label>
+      </div>
+    </div>
+
+    <div id="pt6">
+      <div id="spc">
+        <h5>Você prefere assistir futebol:</h5>
+        <input name="pf" type="radio"><label>No estadio</label><br>
+        <input name="pf" type="radio"><label>Na Tv/Streaming</label><br>
+        <input name="pf" type="radio"><label>Pela internet</label><br>
+        <input name="pf" type="radio"><label>Apenas os lances</label><br>
+        <input name="pf" type="radio"><label>Nunca</label>
+      </div>
+    </div>
+
+    <div id="pt7">
+      <div id="spc">
+        <h5>Que tipo de jogo você mais gosta de assistir?</h5>
+        <input name="like" type="radio"><label>Campeonatos nacionais</label><br>
+        <input name="like" type="radio"><label>Apenas os internacionais</label><br>
+        <input name="like" type="radio"><label>Copa do mundo/Seleções</label><br>
+        <input name="like" type="radio"><label>Qualquer um</label><br>
+        <input name="like" type="radio"><label>Nenhum</label>
+      </div>
+    </div>
+
+    <div id="pt8">
+      <div id="spc">
+        <h5>O que mais te atrai no futebol</h5>
+        <input name="atrai" type="radio"><label>O jogo em si</label><br>
+        <input name="atrai" type="radio"><label>A rivalidade e zoação</label><br>
+        <input name="atrai" type="radio"><label>A tática, técnica e estratégia</label><br>
+        <input name="atrai" type="radio"><label>A atmosfera(torcida, festa, etc)</label><br>
+        <input name="atrai" type="radio"><label>Eu não gosto de futebol</label>
+      </div>
+    </div>
+    
+  </form>
+
+  <button type="button" id="bt1" onclick="Reset()">Limpar</button>
+  <button type="button" id="bt2" onclick="Enviar()">Enviar</button> 
+
+  <div id="dvd">
+    <img src="../Imagens/bolaredonda.png" alt="Logo DVD">
+  </div>
+
+  <script>
+    function Enviar(){
+        Swal.fire({
+        title: "Você terminou o questionario!",
+        showCancelButton: true,
+        confirmButtonText: "Salvar",
+        text: "Clique no 'Salvar' para seguir para salvarmos sua resposta!",
+        icon: "success"
+        })
+    };  
+    
+    function Reset() {
+      document.getElementById('Quest').reset()
+    }
+
+    const dvd = document.getElementById("dvd");
+    let x = Math.random() * (window.innerWidth - 150) + 10;
+    let y = Math.random() * (window.innerHeight - 150) + 10;
+    let dx = 2;
+    let dy = 2;
+    let isFleeingFromMouse = false;
+
+    dvd.style.left = x + "px";
+    dvd.style.top = y + "px";
+
+    // Movimento natural da bola (estilo DVD)
+    function animate() {
+      if (!isFleeingFromMouse) {
+        const screenWidth = window.innerWidth;
+        const screenHeight = window.innerHeight;
+        const dvdWidth = dvd.offsetWidth;
+        const dvdHeight = dvd.offsetHeight;
+
+        x += dx;
+        y += dy;
+
+        if (x + dvdWidth >= screenWidth || x <= 0) {
+          dx = -dx;
+        }
+        if (y + dvdHeight >= screenHeight || y <= 0) {
+          dy = -dy;
+        }
+
+        dvd.style.left = x + "px";
+        dvd.style.top = y + "px";
+      }
+
+      requestAnimationFrame(animate);
+    }
+
+    // Detecta o mouse e faz a bola fugir
+    document.addEventListener('mousemove', (e) => {
+      const mouseX = e.clientX;
+      const mouseY = e.clientY;
+      
+      const ballCenterX = x + 40;
+      const ballCenterY = y + 40;
+      
+      const distanceX = ballCenterX - mouseX;
+      const distanceY = ballCenterY - mouseY;
+      const distance = Math.sqrt(distanceX * distanceX + distanceY * distanceY);
+      
+      // Se o mouse estiver perto da bola (150px)
+      if (distance < 150) {
+        isFleeingFromMouse = true;
+        dvd.classList.add('fleeing');
+        
+        const angle = Math.atan2(distanceY, distanceX);
+        const force = (150 - distance) / 150;
+        
+        // Movimento de fuga
+        x += Math.cos(angle) * force * 15;
+        y += Math.sin(angle) * force * 15;
+        
+        // Mantém a bola dentro da tela
+        x = Math.max(0, Math.min(window.innerWidth - 80, x));
+        y = Math.max(0, Math.min(window.innerHeight - 80, y));
+        
+        dvd.style.left = x + "px";
+        dvd.style.top = y + "px";
+        
+        // Volta ao movimento normal após um tempo
+        setTimeout(() => {
+          isFleeingFromMouse = false;
+          dvd.classList.remove('fleeing');
+        }, 2000);
+      }
+    });
+
+    animate();
+
+  </script>
+
+  <!-- Optional JavaScript -->
+  <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
+    integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
+    crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"
+    integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1"
+    crossorigin="anonymous"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"
+    integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
